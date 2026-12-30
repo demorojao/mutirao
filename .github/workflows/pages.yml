@@ -27,8 +27,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Frontend only: skip `tsc --noEmit` from `npm run build`, which also
+      # type-checks the Node API (not part of this static preview).
       - name: Build static preview (frontend only, no API)
-        run: npm run build -- --base=/mutirao/
+        run: npx vite build --base=/mutirao/
       - name: SPA fallback
         run: cp dist/index.html dist/404.html
       - uses: actions/configure-pages@v5
