@@ -1,11 +1,13 @@
 {
   "name": "mutirao",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "App do bem do bairro: plantar, limpar, emprestar e competir de forma amigável entre bairros.",
   "license": "MIT",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
