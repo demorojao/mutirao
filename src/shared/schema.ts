@@ -29,3 +29,11 @@ export function parseAction(input: unknown): Result<ActionInput> {
   if (!titulo) return { ok: false, error: "titulo inválido" };
   return { ok: true, value: { kind: o.kind as ActionKind, bairro, titulo } };
 }
+
+export function normalizeBairro(v: string): string {
+  return v.normalize("NFC").trim().replace(/\s+/g, " ");
+}
+
+export function bairroKey(v: string): string {
+  return normalizeBairro(v).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("pt-BR");
+}
