@@ -1,0 +1,29 @@
+{
+  "name": "mutirao",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "App do bem do bairro: plantar, limpar, emprestar e competir de forma amigável entre bairros.",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "node src/server/index.ts",
+    "test": "node --test \"tests/*.test.ts\"",
+    "check": "tsc --noEmit && node --test \"tests/*.test.ts\"",
+    "scan:secrets": "node scripts/scan-secrets.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.6"
+  }
+}
