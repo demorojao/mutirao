@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; margin: 0; color: #1a2b1e; background: #f4f8f4; }
+main { max-width: 720px; margin: 2rem auto; padding: 0 1rem 3rem; }
+form label { display: block; margin: 0.75rem 0; }
+form select, form input { display: block; width: 100%; max-width: 480px; padding: 0.5rem; margin-top: 0.25rem; font-size: 1rem; }
+button { padding: 0.6rem 1.4rem; font-size: 1rem; cursor: pointer; }
+button:disabled { opacity: 0.55; cursor: wait; }
+.msg-erro { color: #b00020; }
+.msg-ok { color: #14632c; }
